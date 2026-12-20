@@ -1,0 +1,374 @@
+{
+  "meta": {
+    "region": "Ростовская область",
+    "year": 2024,
+    "crop": "Зерновые и зернобобовые культуры (без кукурузы)",
+    "unit": "ц/га",
+    "regional_average_yield_c_per_ha": 33.2,
+    "regional_yoy_pct_2023": 74.6,
+    "district_count": 43,
+    "city_count": 11,
+    "stats": {
+      "mean_yield_c_per_ha": 31.21,
+      "median_yield_c_per_ha": 29.3,
+      "min_yield_c_per_ha": 16.9,
+      "max_yield_c_per_ha": 55.2,
+      "count_ge_45": 5,
+      "count_lt_20": 6,
+      "leader_district": "Целинский",
+      "leader_yield_c_per_ha": 55.2,
+      "azov_yield_c_per_ha": 40.1
+    },
+    "sources": [
+      {
+        "name": "Ростовстат. Уборка сельскохозяйственных культур",
+        "url": "https://61.rosstat.gov.ru/storage/mediabank/Уборка%20сельскохозяйственных%20культур.pdf"
+      },
+      {
+        "name": "Ростовстат. Итоги уборки сельскохозяйственных культур по Ростовской области за 2024 г.",
+        "url": "https://61.rosstat.gov.ru/storage/mediabank/Итоги%20уборки_2024_1012450.pdf"
+      }
+    ],
+    "caveats": [
+      "Значения урожайности взяты из таблицы Ростовстата «Итоги уборки урожая на территории Ростовской области в 2024 году» (публикация 31.03.2025). В других материалах Ростовстата фигурируют иные сводные оценки (например, 32,1 ц/га на 27.11.2024; 34,3 ц/га в среднем по области) — расхождение сохранено как примечание, числа в разделе не выдуманы.",
+      "Показатель «в % к 2023 году» приведён по данным Росстата; для городских округов в источнике отсутствует (н/д).",
+      "Для части городских округов значение урожайности не опубликовано (н/д, null).",
+      "По картофелю и подсолнечнику данные приведены в 20 из 43 муниципальных районов (по сводке Росстата).",
+      "Убранная площадь и валовой сбор по районам в открытой таблице не приведены — показана только урожайность (ц/га).",
+      "Средняя по области (33,2 ц/га) — справочный показатель из источника; это не среднее арифметическое по 43 районам в этом файле."
+    ]
+  },
+  "records": [
+    {
+      "district": "Азовский",
+      "type": "district",
+      "yield_c_per_ha": 40.1,
+      "yoy_pct_2023": 81.3
+    },
+    {
+      "district": "Аксайский",
+      "type": "district",
+      "yield_c_per_ha": 33.0,
+      "yoy_pct_2023": 69.8
+    },
+    {
+      "district": "Багаевский",
+      "type": "district",
+      "yield_c_per_ha": 38.9,
+      "yoy_pct_2023": 81.7
+    },
+    {
+      "district": "Белокалитвинский",
+      "type": "district",
+      "yield_c_per_ha": 22.3,
+      "yoy_pct_2023": 55.2
+    },
+    {
+      "district": "Боковский",
+      "type": "district",
+      "yield_c_per_ha": 19.9,
+      "yoy_pct_2023": 48.1
+    },
+    {
+      "district": "Верхнедонской",
+      "type": "district",
+      "yield_c_per_ha": 24.1,
+      "yoy_pct_2023": 62.9
+    },
+    {
+      "district": "Веселовский",
+      "type": "district",
+      "yield_c_per_ha": 44.1,
+      "yoy_pct_2023": 96.7
+    },
+    {
+      "district": "Волгодонской",
+      "type": "district",
+      "yield_c_per_ha": 27.0,
+      "yoy_pct_2023": 69.1
+    },
+    {
+      "district": "Дубовский",
+      "type": "district",
+      "yield_c_per_ha": 30.2,
+      "yoy_pct_2023": 73.1
+    },
+    {
+      "district": "Егорлыкский",
+      "type": "district",
+      "yield_c_per_ha": 48.0,
+      "yoy_pct_2023": 96.4
+    },
+    {
+      "district": "Заветинский",
+      "type": "district",
+      "yield_c_per_ha": 26.7,
+      "yoy_pct_2023": 73.4
+    },
+    {
+      "district": "Зерноградский",
+      "type": "district",
+      "yield_c_per_ha": 48.8,
+      "yoy_pct_2023": 112.4
+    },
+    {
+      "district": "Зимовниковский",
+      "type": "district",
+      "yield_c_per_ha": 32.9,
+      "yoy_pct_2023": 81.0
+    },
+    {
+      "district": "Кагальницкий",
+      "type": "district",
+      "yield_c_per_ha": 43.9,
+      "yoy_pct_2023": 90.5
+    },
+    {
+      "district": "Каменский",
+      "type": "district",
+      "yield_c_per_ha": 21.4,
+      "yoy_pct_2023": 53.2
+    },
+    {
+      "district": "Кашарский",
+      "type": "district",
+      "yield_c_per_ha": 21.1,
+      "yoy_pct_2023": 45.7
+    },
+    {
+      "district": "Константиновский",
+      "type": "district",
+      "yield_c_per_ha": 29.3,
+      "yoy_pct_2023": 59.8
+    },
+    {
+      "district": "Красносулинский",
+      "type": "district",
+      "yield_c_per_ha": 16.9,
+      "yoy_pct_2023": 41.2
+    },
+    {
+      "district": "Куйбышевский",
+      "type": "district",
+      "yield_c_per_ha": 30.0,
+      "yoy_pct_2023": 49.8
+    },
+    {
+      "district": "Мартыновский",
+      "type": "district",
+      "yield_c_per_ha": 36.3,
+      "yoy_pct_2023": 78.9
+    },
+    {
+      "district": "Матвеево-Курганский",
+      "type": "district",
+      "yield_c_per_ha": 30.9,
+      "yoy_pct_2023": 57.3
+    },
+    {
+      "district": "Миллеровский",
+      "type": "district",
+      "yield_c_per_ha": 17.1,
+      "yoy_pct_2023": 42.2
+    },
+    {
+      "district": "Милютинский",
+      "type": "district",
+      "yield_c_per_ha": 19.6,
+      "yoy_pct_2023": 53.1
+    },
+    {
+      "district": "Морозовский",
+      "type": "district",
+      "yield_c_per_ha": 21.3,
+      "yoy_pct_2023": 51.1
+    },
+    {
+      "district": "Мясниковский",
+      "type": "district",
+      "yield_c_per_ha": 42.9,
+      "yoy_pct_2023": 77.0
+    },
+    {
+      "district": "Неклиновский",
+      "type": "district",
+      "yield_c_per_ha": 40.1,
+      "yoy_pct_2023": 73.8
+    },
+    {
+      "district": "Обливский",
+      "type": "district",
+      "yield_c_per_ha": 21.5,
+      "yoy_pct_2023": 58.6
+    },
+    {
+      "district": "Октябрьский",
+      "type": "district",
+      "yield_c_per_ha": 27.6,
+      "yoy_pct_2023": 64.2
+    },
+    {
+      "district": "Орловский",
+      "type": "district",
+      "yield_c_per_ha": 38.4,
+      "yoy_pct_2023": 84.4
+    },
+    {
+      "district": "Песчанокопский",
+      "type": "district",
+      "yield_c_per_ha": 54.7,
+      "yoy_pct_2023": 108.7
+    },
+    {
+      "district": "Пролетарский",
+      "type": "district",
+      "yield_c_per_ha": 41.5,
+      "yoy_pct_2023": 89.8
+    },
+    {
+      "district": "Ремонтненский",
+      "type": "district",
+      "yield_c_per_ha": 29.9,
+      "yoy_pct_2023": 79.5
+    },
+    {
+      "district": "Родионово-Несветайский",
+      "type": "district",
+      "yield_c_per_ha": 29.1,
+      "yoy_pct_2023": 58.1
+    },
+    {
+      "district": "Сальский",
+      "type": "district",
+      "yield_c_per_ha": 45.4,
+      "yoy_pct_2023": 99.6
+    },
+    {
+      "district": "Семикаракорский",
+      "type": "district",
+      "yield_c_per_ha": 34.1,
+      "yoy_pct_2023": 74.9
+    },
+    {
+      "district": "Советский",
+      "type": "district",
+      "yield_c_per_ha": 17.3,
+      "yoy_pct_2023": 52.0
+    },
+    {
+      "district": "Тарасовский",
+      "type": "district",
+      "yield_c_per_ha": 22.2,
+      "yoy_pct_2023": 54.7
+    },
+    {
+      "district": "Тацинский",
+      "type": "district",
+      "yield_c_per_ha": 22.9,
+      "yoy_pct_2023": 57.5
+    },
+    {
+      "district": "Усть-Донецкий",
+      "type": "district",
+      "yield_c_per_ha": 29.1,
+      "yoy_pct_2023": 60.9
+    },
+    {
+      "district": "Целинский",
+      "type": "district",
+      "yield_c_per_ha": 55.2,
+      "yoy_pct_2023": 105.3
+    },
+    {
+      "district": "Цимлянский",
+      "type": "district",
+      "yield_c_per_ha": 26.7,
+      "yoy_pct_2023": 62.5
+    },
+    {
+      "district": "Чертковский",
+      "type": "district",
+      "yield_c_per_ha": 20.9,
+      "yoy_pct_2023": 47.4
+    },
+    {
+      "district": "Шолоховский",
+      "type": "district",
+      "yield_c_per_ha": 18.9,
+      "yoy_pct_2023": 47.3
+    },
+    {
+      "district": "Азов",
+      "type": "city",
+      "yield_c_per_ha": 20.1,
+      "yoy_pct_2023": null
+    },
+    {
+      "district": "Батайск",
+      "type": "city",
+      "yield_c_per_ha": 43.7,
+      "yoy_pct_2023": null
+    },
+    {
+      "district": "Волгодонск",
+      "type": "city",
+      "yield_c_per_ha": 25.3,
+      "yoy_pct_2023": null
+    },
+    {
+      "district": "Гуково",
+      "type": "city",
+      "yield_c_per_ha": null,
+      "yoy_pct_2023": null,
+      "note": "н/д"
+    },
+    {
+      "district": "Донецк",
+      "type": "city",
+      "yield_c_per_ha": 22.0,
+      "yoy_pct_2023": null,
+      "note": "только пшеница"
+    },
+    {
+      "district": "Каменск-Шахтинский",
+      "type": "city",
+      "yield_c_per_ha": null,
+      "yoy_pct_2023": null,
+      "note": "н/д"
+    },
+    {
+      "district": "Новочеркасск",
+      "type": "city",
+      "yield_c_per_ha": 6.5,
+      "yoy_pct_2023": null
+    },
+    {
+      "district": "Новошахтинск",
+      "type": "city",
+      "yield_c_per_ha": null,
+      "yoy_pct_2023": null,
+      "note": "н/д"
+    },
+    {
+      "district": "Ростов-на-Дону",
+      "type": "city",
+      "yield_c_per_ha": null,
+      "yoy_pct_2023": null,
+      "note": "н/д"
+    },
+    {
+      "district": "Таганрог",
+      "type": "city",
+      "yield_c_per_ha": null,
+      "yoy_pct_2023": null,
+      "note": "н/д"
+    },
+    {
+      "district": "Шахты",
+      "type": "city",
+      "yield_c_per_ha": null,
+      "yoy_pct_2023": null,
+      "note": "н/д"
+    }
+  ]
+}

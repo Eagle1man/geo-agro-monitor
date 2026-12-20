@@ -1,0 +1,2 @@
+year,district,crop_ru,crop_code,yield_c_per_ha,harvested_area_ha,gross_harvest_t,source,source_url,notes,ndvi_mean,ndvi_p10,ndvi_p50,ndvi_p90,ndvi_valid_fraction,ndvi_area
+2024,Азовский район,Зерновые и зернобобовые культуры (без кукурузы),grain_legumes_excl_corn,40.1,,,Ростовстат. Итоги уборки сельскохозяйственных культур по Ростовской области за 2024 г.,https://61.rosstat.gov.ru/storage/mediabank/Итоги%20уборки_2024_1012450.pdf,"Урожайность 40,1 ц/га (2024 в % к 2023 = 81,3%). Валовый сбор/площадь в этой таблице не указаны.",0.4316,0.2415,0.3781,0.7682,0.7301,208973.3

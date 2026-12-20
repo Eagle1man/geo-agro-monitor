@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Geo Agro Monitor — Аналитический отчёт (Азовский район, 2025)</title>
+  <link rel="stylesheet" href="assets/css/report_print.css">
+</head>
+<body>
+
+  <!-- ==================== PAGE 1 ==================== -->
+  <section class="page page-1">
+    <header class="hero-band">
+      <div class="badge">Сезон 2025</div>
+      <p class="eyebrow">Аналитический отчёт · Демонстрация платформы</p>
+      <h1>Геомониторинг сельхозземель<br>Азовского района</h1>
+      <p class="subtitle">Sentinel-2 / NDVI · сезон 2025 · Ростовская область</p>
+    </header>
+
+    <p class="lead">
+      Настоящий отчёт демонстрирует возможности платформы Geo Agro Monitor на примере Азовского района
+      Ростовской области. По открытым спутниковым данным Sentinel-2 L2A построены месячные NDVI-композиты
+      сезона 2025 года, рассчитаны сводные показатели по району и маске сельхозземель OpenStreetMap,
+      а также собраны погодный контекст и справочные данные по урожайности. Материал предназначен для
+      ознакомления с интерфейсом и аналитическими продуктами платформы.
+    </p>
+
+    <figure class="figure">
+      <div class="figure-frame tall">
+        <img src="assets/img/map_ndvi_2025-06.png" alt="Карта Азовского района: NDVI-слой за июнь 2025 года">
+      </div>
+      <figcaption>
+        <span class="fig-num">Рис. 1.</span> Карта района: NDVI-слой (июнь 2025), переключатель месяцев и сводка показателей.
+      </figcaption>
+    </figure>
+
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-value">0,432</div>
+        <div class="kpi-label">NDVI mean<span class="kpi-note">мозаика области, июнь</span></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value">208&nbsp;973<span class="kpi-unit">га</span></div>
+        <div class="kpi-label">Валидная площадь<span class="kpi-note">мозаика области</span></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value">73,0<span class="kpi-unit">%</span></div>
+        <div class="kpi-label">Доля валидных пикселей<span class="kpi-note">после маски SCL</span></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value">138&nbsp;773<span class="kpi-unit">га</span></div>
+        <div class="kpi-label">Сельхозземли OSM<span class="kpi-note">48,5% от территории</span></div>
+      </div>
+    </div>
+
+    <div class="feature-block">
+      <h3>Что уже работает</h3>
+      <ul class="feature-list">
+        <li><strong>NDVI-композиты.</strong> 6 месячных медианных NDVI-композитов за 2025-04…09 по 19–35 сценам Sentinel-2 L2A (20&nbsp;м, маска SCL) на каждый месяц.</li>
+        <li><strong>Интерактивная карта.</strong> NDVI-слои, переключение месяцев, прозрачность, OSM-контуры сельхозземель (1&nbsp;890), граница района и сводка показателей.</li>
+        <li><strong>Аналитика и отчёты.</strong> Сезонная кривая NDVI (район + cropland), погодный контекст, алерты, экспорт отчёта и CSV.</li>
+      </ul>
+    </div>
+
+    <footer class="page-footer">
+      <span class="footer-left">Geo Agro Monitor · Азовский район · 2026</span>
+      <span class="footer-right">стр. <span class="page-num">1</span> из 3</span>
+    </footer>
+  </section>
+
+  <!-- ==================== PAGE 2 ==================== -->
+  <section class="page page-2">
+    <p class="section-label">Сезонная динамика</p>
+    <h2>Сезонная динамика NDVI: от пика в мае к спаду к сентябрю</h2>
+    <p class="page-intro">
+      Медианные месячные композиты Sentinel-2 показывают выраженный сезонный ход вегетации на территории
+      Азовского района. Значения по маске сельхозземель (cropland OSM) ниже районного среднего в период
+      активного роста и сенокоса, что отражает структуру землепользования и фенологию полевых культур.
+    </p>
+
+    <figure class="figure">
+      <div class="figure-frame medium">
+        <img src="assets/img/map_ndvi_2025-09.png" alt="Карта Азовского района: NDVI-слой за сентябрь 2025 года">
+      </div>
+      <figcaption>
+        <span class="fig-num">Рис. 2.</span> Карта NDVI на сентябрь 2025&nbsp;г.: пространственная неоднородность и снижение индекса к концу сезона.
+      </figcaption>
+    </figure>
+
+    <div class="table-wrap">
+      <p class="table-title">Среднемесячный NDVI Азовского района (сезон 2025)</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Месяц</th>
+            <th class="num">Район (весь)</th>
+            <th class="num">Cropland (OSM)</th>
+            <th>Комментарий</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2025-04 (апрель)</td>
+            <td class="num">0,451</td>
+            <td class="num">0,450</td>
+            <td>Старт вегетации, значения близки</td>
+          </tr>
+          <tr class="highlight">
+            <td>2025-05 (май)</td>
+            <td class="num">0,567</td>
+            <td class="num">0,545</td>
+            <td>Пик вегетации сезона</td>
+          </tr>
+          <tr>
+            <td>2025-06 (июнь)</td>
+            <td class="num">0,454</td>
+            <td class="num">0,380</td>
+            <td>Спад на полях, расхождение с районом</td>
+          </tr>
+          <tr>
+            <td>2025-07 (июль)</td>
+            <td class="num">0,329</td>
+            <td class="num">0,221</td>
+            <td>Жаркий период, минимум зелёной биомассы на cropland</td>
+          </tr>
+          <tr>
+            <td>2025-08 (август)</td>
+            <td class="num">0,293</td>
+            <td class="num">0,186</td>
+            <td>Минимум cropland за сезон</td>
+          </tr>
+          <tr>
+            <td>2025-09 (сентябрь)</td>
+            <td class="num">0,276</td>
+            <td class="num">0,258</td>
+            <td>Сезонный минимум района, частичное восстановление на полях</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="narrative">
+      <strong>Вывод.</strong> Пик вегетации — май (0,567); к сентябрю средний NDVI снижается до 0,276
+      (−51% к маю). На сельхозземлях минимум приходится на август (0,186), к сентябрю — восстановление
+      до 0,258. Погодный контекст 2025: осадки 251&nbsp;мм, ET0 852&nbsp;мм, GDD 1760&nbsp;°C·сут;
+      зафиксированы 4 погодных алерта (1 тепловой стресс, 3 засушливых периода).
+    </p>
+
+    <footer class="page-footer">
+      <span class="footer-left">Geo Agro Monitor · Азовский район · 2026</span>
+      <span class="footer-right">стр. <span class="page-num">2</span> из 3</span>
+    </footer>
+  </section>
+
+  <!-- ==================== PAGE 3 ==================== -->
+  <section class="page page-3">
+    <p class="section-label">Аналитика и ограничения</p>
+    <h2>Аналитика, урожайность и ограничения</h2>
+    <p class="page-intro">
+      Сводные показатели объединяют спутниковую аналитику NDVI, агрометеорологический контекст и
+      справочную статистику урожайности для интерпретации результатов мониторинга.
+    </p>
+
+    <figure class="figure">
+      <div class="figure-frame stats">
+        <img src="assets/img/stats_2025.png" alt="Страница статистики Geo Agro Monitor: сводные карточки NDVI, сезонная кривая и агрометеорология">
+      </div>
+      <figcaption>
+        <span class="fig-num">Рис. 3.</span> Страница статистики: сводные карточки NDVI, сезонная кривая и агрометеорология.
+      </figcaption>
+    </figure>
+
+    <div class="table-wrap">
+      <p class="table-title">Ключевые результаты и ограничения</p>
+      <table class="detail-table">
+        <tbody>
+          <tr>
+            <td>NDVI-композит (июнь 2025)</td>
+            <td>mean 0,454 · p50 0,413 · p10 0,245 · p90 0,779 · валидная площадь 240&nbsp;160&nbsp;га (83,9%); 19 сцен, 2 тайла 37TEN/37TEM, 20&nbsp;м.</td>
+          </tr>
+          <tr>
+            <td>Покрытие Sentinel-2</td>
+            <td>6 месяцев 2025-04…09 · 71–76 сцен/мес. · 14–16 уникальных дат/мес. · медианный интервал 2 дня.</td>
+          </tr>
+          <tr>
+            <td>Урожайность 2024 (Ростовстат)</td>
+            <td>Азовский район 40,1 ц/га (зерновые и зернобобовые без кукурузы); по области 43 района + 11 горокругов, средняя 33,2 ц/га.</td>
+          </tr>
+          <tr>
+            <td>Картофель и подсолнечник</td>
+            <td>Частично: 20 и 21 муниципальный район из 43 (данные Ростовстата по наличию).</td>
+          </tr>
+          <tr>
+            <td>Ограничения</td>
+            <td>NDVI — не урожайность; районный агрегат включает несельхозземли; OSM-маска — не кадастр; сравнение NDVI&harr;урожайность 2024 не закрыто (нет NDVI 2024 и площади/валового сбора).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="sources">
+      <p><span class="src-label">Источники данных:</span> Sentinel-2 L2A (AWS Earth Search), ERA5/Open-Meteo, OpenStreetMap (Overpass), Росстат/Ростовстат.</p>
+      <p><span class="src-label">Примечание:</span> скриншоты интерфейса Geo Agro Monitor; NDVI-слой на карте — визуализация Sentinel-2 L2A; сводные показатели — из расчётов платформы (мозаика области и медианные композиты).</p>
+    </div>
+
+    <footer class="page-footer">
+      <span class="footer-left">Geo Agro Monitor · Азовский район · 2026</span>
+      <span class="footer-right">стр. <span class="page-num">3</span> из 3</span>
+    </footer>
+  </section>
+
+</body>
+</html>

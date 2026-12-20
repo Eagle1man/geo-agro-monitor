@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "district": "Азовский район",
+    "district_en": "Azovsky District",
+    "region": "Ростовская область",
+    "year": 2025,
+    "season": "апрель — сентябрь 2025",
+    "season_mmdd": "04-01..09-30",
+    "generated_note": "Данные собраны из отчётов платформы. Показатели — из расчётов репозитория geo-agro-monitor."
+  },
+  "kpi": {
+    "june_district_mosaic": {
+      "label": "NDVI, июнь 2025 (мозаика области, районный срез)",
+      "ndvi_mean": 0.4316,
+      "ndvi_p10": 0.2415,
+      "ndvi_p50": 0.3781,
+      "ndvi_p90": 0.7682,
+      "valid_fraction": 0.7301,
+      "area_ha_valid": 208973.3,
+      "source": "data/rosstat/azov_ndvi_district_stats_2025-06.json",
+      "note": "Мозаика области по 4 тайлам MGRS, лучший снимок на тайл; включает несельскохозяйственные земли."
+    },
+    "june_median_composite": {
+      "label": "Медианный композит NDVI, июнь 2025 (Азовский район)",
+      "ndvi_mean": 0.454,
+      "ndvi_p10": 0.2451,
+      "ndvi_p50": 0.4126,
+      "ndvi_p90": 0.7788,
+      "valid_fraction": 0.839,
+      "area_ha_valid": 240160.4,
+      "scenes": 19,
+      "source": "data/rosstat/azov_ndvi_median_composite_stats_2025-06.json",
+      "note": "Попиксельная медиана NDVI по 19 сценам Sentinel-2 L2A (B04/B08), облачность < 60%, маска SCL."
+    }
+  },
+  "season": [
+    {
+      "month": "2025-04",
+      "label": "Апр",
+      "label_full": "Апрель 2025",
+      "district_ndvi_mean": 0.450786,
+      "district_ndvi_p50": 0.457329,
+      "cropland_ndvi_mean": 0.449625,
+      "cropland_ndvi_p50": 0.424461,
+      "valid_fraction": 0.839013,
+      "area_ha_valid": 240160.5022,
+      "scenes": 19,
+      "cropland_valid_area_ha": 116383.9138
+    },
+    {
+      "month": "2025-05",
+      "label": "Май",
+      "label_full": "Май 2025",
+      "district_ndvi_mean": 0.567442,
+      "district_ndvi_p50": 0.652123,
+      "cropland_ndvi_mean": 0.545392,
+      "cropland_ndvi_p50": 0.63594,
+      "valid_fraction": 0.839013,
+      "area_ha_valid": 240160.5022,
+      "scenes": 21,
+      "cropland_valid_area_ha": 116383.9138
+    },
+    {
+      "month": "2025-06",
+      "label": "Июн",
+      "label_full": "Июнь 2025",
+      "district_ndvi_mean": 0.454,
+      "district_ndvi_p50": 0.4126,
+      "cropland_ndvi_mean": 0.379538,
+      "cropland_ndvi_p50": 0.346802,
+      "valid_fraction": 0.839,
+      "area_ha_valid": 240160.4,
+      "scenes": 19,
+      "cropland_valid_area_ha": 116383.9138
+    },
+    {
+      "month": "2025-07",
+      "label": "Июл",
+      "label_full": "Июль 2025",
+      "district_ndvi_mean": 0.32914,
+      "district_ndvi_p50": 0.242144,
+      "cropland_ndvi_mean": 0.220888,
+      "cropland_ndvi_p50": 0.174164,
+      "valid_fraction": 0.839013,
+      "area_ha_valid": 240160.5022,
+      "scenes": 31,
+      "cropland_valid_area_ha": 116383.9138
+    },
+    {
+      "month": "2025-08",
+      "label": "Авг",
+      "label_full": "Август 2025",
+      "district_ndvi_mean": 0.292557,
+      "district_ndvi_p50": 0.192329,
+      "cropland_ndvi_mean": 0.186128,
+      "cropland_ndvi_p50": 0.149726,
+      "valid_fraction": 0.839013,
+      "area_ha_valid": 240160.5022,
+      "scenes": 35,
+      "cropland_valid_area_ha": 116383.9138
+    },
+    {
+      "month": "2025-09",
+      "label": "Сен",
+      "label_full": "Сентябрь 2025",
+      "district_ndvi_mean": 0.275997,
+      "district_ndvi_p50": 0.180134,
+      "cropland_ndvi_mean": 0.258357,
+      "cropland_ndvi_p50": 0.183854,
+      "valid_fraction": 0.839013,
+      "area_ha_valid": 240160.5022,
+      "scenes": 28,
+      "cropland_valid_area_ha": 116383.9138
+    }
+  ],
+  "coverage": {
+    "period": "2025-04-01 — 2025-09-30",
+    "collection": "Sentinel-2 L2A (Earth Search STAC)",
+    "scenes_per_month_min": 71,
+    "scenes_per_month_max": 76,
+    "unique_dates_per_month_min": 14,
+    "unique_dates_per_month_max": 16,
+    "median_gap_days": 2,
+    "tiles_total": 4,
+    "tiles_used": 2,
+    "tiles": ["37TEN", "37TEM", "37TDM", "37TDN"],
+    "tiles_used_list": ["37TEN", "37TEM"],
+    "bbox": [38.6855937, 46.5599924, 39.7999072, 47.2391745],
+    "source": "data/coverage/azov_s2_2025.json",
+    "note": "Покрытие по набору сцен STAC в окрестности района; используется 2 основных тайла для композитов."
+  },
+  "cropland": {
+    "source_name": "OpenStreetMap (Overpass API)",
+    "source_filter": "landuse=farmland|orchard|vineyard|greenhouse_horticulture",
+    "area_ha": 138773.159,
+    "district_area_ha": 286241.546,
+    "share_of_district_pct": 48.4811,
+    "features_count": 1890,
+    "valid_area_ha_geodesic": 116383.9138,
+    "valid_fraction": 0.838663,
+    "source": "data/azov_composite/azov_cropland_ndvi_2025.json",
+    "note": "Площадь сельхозземель рассчитана по геодезической площади полигонов. OSM — не кадастр."
+  },
+  "weather": {
+    "year": 2025,
+    "season_label": "апрель — сентябрь",
+    "point": {
+      "lat": 47.135323,
+      "lon": 39.283386,
+      "elevation_m": 1.0
+    },
+    "values_2025": {
+      "precipitation_sum_mm": 251.0,
+      "precip_days_ge_1mm": 44,
+      "gdd_base_10_c": 1760.35,
+      "hot_days_tmax_ge_30c": 31,
+      "et0_sum_mm": 852.36,
+      "water_balance_mm": -601.36
+    },
+    "normals_1991_2020": {
+      "precipitation_sum_mm": 250.443,
+      "precip_days_ge_1mm": 44.867,
+      "gdd_base_10_c": 1746.027,
+      "hot_days_tmax_ge_30c": 27.767,
+      "et0_sum_mm": 789.1,
+      "water_balance_mm": -538.656
+    },
+    "baseline_2020_2024": {
+      "precipitation_sum_mm": 286.48,
+      "precip_days_ge_1mm": 41.4,
+      "gdd_base_10_c": 1857.9,
+      "hot_days_tmax_ge_30c": 38.4,
+      "et0_sum_mm": 871.446,
+      "water_balance_mm": -584.966
+    },
+    "deviation_2025_vs_normals_pct": {
+      "precipitation_sum_mm": 0.222,
+      "gdd_base_10_c": 0.82,
+      "hot_days_tmax_ge_30c": 11.643,
+      "et0_sum_mm": 8.017,
+      "water_balance_mm": 11.641
+    },
+    "source": "data/weather/azov_season_2025.json",
+    "normals_source": "data/weather/azov_normals_1991_2020.json",
+    "note": "Погодные показатели рассчитаны по точке района (Open-Meteo ERA5), сезон 01.04–30.09. Это контекст, не объяснение динамики NDVI."
+  },
+  "composite_june": {
+    "ndvi_mean": 0.454,
+    "valid_fraction": 0.839,
+    "area_ha_valid": 240160.4,
+    "label": "Медианный композит NDVI, июнь 2025"
+  }
+}

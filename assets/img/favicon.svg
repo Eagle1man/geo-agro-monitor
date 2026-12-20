@@ -1,0 +1,22 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Geo Agro Monitor">
+  <defs>
+    <clipPath id="r">
+      <rect x="6" y="6" width="52" height="52" rx="14" ry="14"/>
+    </clipPath>
+  </defs>
+  <rect x="6" y="6" width="52" height="52" rx="14" ry="14" fill="#1a5c3a"/>
+  <g clip-path="url(#r)">
+    <!-- NDVI contour layers -->
+    <ellipse cx="20" cy="52" rx="28" ry="18" fill="#237a4a"/>
+    <ellipse cx="18" cy="50" rx="22" ry="14" fill="#4aa35a"/>
+    <ellipse cx="16" cy="48" rx="15" ry="10" fill="#8bc34a"/>
+    <ellipse cx="15" cy="46" rx="9" ry="6" fill="#c7d95a"/>
+    <!-- leaf / location pin hybrid -->
+    <path d="M44 18c-7 0-14 4-18 10-3 5-3 11 0 16 1 2 3 4 6 4 4 0 7-2 9-5 4-5 6-12 5-19 0-3-1-5-2-6z" fill="#eaf5e6" fill-opacity="0.95"/>
+    <path d="M44 18c-1 1-2 2-2 6 0 7-2 14-6 19-2 3-5 5-9 5" fill="none" stroke="#1a5c3a" stroke-width="2" stroke-linecap="round"/>
+    <path d="M38 28c-4 1-7 4-9 7" fill="none" stroke="#1a5c3a" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M41 36c-3 1-6 3-8 6" fill="none" stroke="#1a5c3a" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="43.5" cy="24.5" r="2.2" fill="#1a5c3a"/>
+  </g>
+  <rect x="6" y="6" width="52" height="52" rx="14" ry="14" fill="none" stroke="#0f3d26" stroke-width="1" stroke-opacity="0.25"/>
+</svg>

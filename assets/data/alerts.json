@@ -1,0 +1,261 @@
+{
+  "meta": {
+    "eyebrow": "Алерты",
+    "title": "Погодные риски и NDVI-контроль",
+    "lead": "Сводка фактических погодных алертов за сезон 2025 и пилотного NDVI-контроля по Азовскому району. Здесь показаны только наблюдаемые события по заданным правилам — без прогноза урожайности и без вывода о причинности.",
+    "district": "Азовский район",
+    "season": {
+      "year": 2025,
+      "start": "2025-04-01",
+      "end": "2025-09-30",
+      "label": "апрель–сентябрь 2025"
+    }
+  },
+  "summary": {
+    "cards": [
+      {
+        "key": "weather_total",
+        "label": "Погодные алерты",
+        "value": 4,
+        "tone": "warning",
+        "note": "за сезон 2025"
+      },
+      {
+        "key": "heat_stress",
+        "label": "Тепловой стресс",
+        "value": 1,
+        "tone": "critical",
+        "note": "эпизод ≥ 33°C"
+      },
+      {
+        "key": "dry_spell",
+        "label": "Засушливые периоды",
+        "value": 3,
+        "tone": "warning",
+        "note": "окна по 20 дней"
+      },
+      {
+        "key": "ndvi_alerts",
+        "label": "NDVI-алерты",
+        "value": 0,
+        "tone": "ok",
+        "note": "пилот, 2025"
+      }
+    ],
+    "weather_breakdown": {
+      "total": 4,
+      "heat_stress": 1,
+      "dry_spell": 3
+    },
+    "ndvi_breakdown": {
+      "total": 0,
+      "period": "апрель–сентябрь 2025"
+    }
+  },
+  "weather": {
+    "title": "Погодные алерты",
+    "source": "data/weather/azov_open_meteo_2020_2025.json",
+    "year": 2025,
+    "season": {
+      "start": "2025-04-01",
+      "end": "2025-09-30"
+    },
+    "observations_used": 183,
+    "generated_at": "2026-12-13T13:09:42.642750+00:00",
+    "params": {
+      "hot_tmax_c": 33.0,
+      "hot_run_days": 3,
+      "dry_days": 20,
+      "dry_precip_mm": 5.0
+    },
+    "params_human": [
+      {
+        "label": "Порог жары",
+        "value": "Tmax ≥ 33,0°C"
+      },
+      {
+        "label": "Длительность жары",
+        "value": "≥ 3 дней подряд"
+      },
+      {
+        "label": "Засушливое окно",
+        "value": "20 дней"
+      },
+      {
+        "label": "Порог осадков",
+        "value": "< 5,0 мм за окно"
+      }
+    ],
+    "alerts": [
+      {
+        "code": "heat_stress",
+        "label": "Тепловой стресс",
+        "icon": "heat",
+        "severity": "critical",
+        "severity_label": "Критический",
+        "message_ru": "Тепловой стресс: 6 дн. подряд (2025-07-08 — 2025-07-13) Tmax >= 33.0°C, максимум 35.7°C.",
+        "period": {
+          "start": "2025-07-08",
+          "end": "2025-07-13",
+          "days": 6,
+          "label": "2025-07-08 — 2025-07-13"
+        },
+        "details": {
+          "start_date": "2025-07-08",
+          "end_date": "2025-07-13",
+          "days": 6,
+          "max_tmax_c": 35.7,
+          "threshold_tmax_c": 33.0,
+          "threshold_days": 3
+        },
+        "metrics": [
+          {
+            "label": "Макс. Tmax",
+            "value": "35,7°C"
+          },
+          {
+            "label": "Порог Tmax",
+            "value": "≥ 33,0°C"
+          },
+          {
+            "label": "Длительность",
+            "value": "6 дн. (порог ≥ 3)"
+          }
+        ]
+      },
+      {
+        "code": "dry_spell",
+        "label": "Засушливый период",
+        "icon": "dry",
+        "severity": "warning",
+        "severity_label": "Предупреждение",
+        "message_ru": "Засушливый период: 20 дн. подряд (2025-06-29 — 2025-07-18), сумма осадков 2.0 мм (< 5.0 мм).",
+        "period": {
+          "start": "2025-06-29",
+          "end": "2025-07-18",
+          "days": 20,
+          "label": "2025-06-29 — 2025-07-18"
+        },
+        "details": {
+          "start_date": "2025-06-29",
+          "end_date": "2025-07-18",
+          "days": 20,
+          "total_precip_mm": 2.0,
+          "threshold_days": 20,
+          "threshold_precip_mm": 5.0
+        },
+        "metrics": [
+          {
+            "label": "Сумма осадков",
+            "value": "2,0 мм"
+          },
+          {
+            "label": "Порог осадков",
+            "value": "< 5,0 мм"
+          },
+          {
+            "label": "Длительность",
+            "value": "20 дн. (порог ≥ 20)"
+          }
+        ]
+      },
+      {
+        "code": "dry_spell",
+        "label": "Засушливый период",
+        "icon": "dry",
+        "severity": "warning",
+        "severity_label": "Предупреждение",
+        "message_ru": "Засушливый период: 20 дн. подряд (2025-07-19 — 2025-08-07), сумма осадков 3.8 мм (< 5.0 мм).",
+        "period": {
+          "start": "2025-07-19",
+          "end": "2025-08-07",
+          "days": 20,
+          "label": "2025-07-19 — 2025-08-07"
+        },
+        "details": {
+          "start_date": "2025-07-19",
+          "end_date": "2025-08-07",
+          "days": 20,
+          "total_precip_mm": 3.8,
+          "threshold_days": 20,
+          "threshold_precip_mm": 5.0
+        },
+        "metrics": [
+          {
+            "label": "Сумма осадков",
+            "value": "3,8 мм"
+          },
+          {
+            "label": "Порог осадков",
+            "value": "< 5,0 мм"
+          },
+          {
+            "label": "Длительность",
+            "value": "20 дн. (порог ≥ 20)"
+          }
+        ]
+      },
+      {
+        "code": "dry_spell",
+        "label": "Засушливый период",
+        "icon": "dry",
+        "severity": "warning",
+        "severity_label": "Предупреждение",
+        "message_ru": "Засушливый период: 20 дн. подряд (2025-08-08 — 2025-08-27), сумма осадков 2.2 мм (< 5.0 мм).",
+        "period": {
+          "start": "2025-08-08",
+          "end": "2025-08-27",
+          "days": 20,
+          "label": "2025-08-08 — 2025-08-27"
+        },
+        "details": {
+          "start_date": "2025-08-08",
+          "end_date": "2025-08-27",
+          "days": 20,
+          "total_precip_mm": 2.2,
+          "threshold_days": 20,
+          "threshold_precip_mm": 5.0
+        },
+        "metrics": [
+          {
+            "label": "Сумма осадков",
+            "value": "2,2 мм"
+          },
+          {
+            "label": "Порог осадков",
+            "value": "< 5,0 мм"
+          },
+          {
+            "label": "Длительность",
+            "value": "20 дн. (порог ≥ 20)"
+          }
+        ]
+      }
+    ]
+  },
+  "ndvi": {
+    "title": "NDVI-контроль (пилот)",
+    "field_id": "azov-demo-field-001",
+    "source_timeseries": "data/timeseries/azov_pilot_ndvi_2025.json",
+    "generated_at": "2026-12-13T12:43:13.289812+00:00",
+    "observations_used": 58,
+    "excluded_low_valid_fraction": 5,
+    "params": {
+      "threshold": 0.15,
+      "window_days": 30
+    },
+    "params_human": [
+      {
+        "label": "Порог падения NDVI",
+        "value": "0,15"
+      },
+      {
+        "label": "Окно сравнения",
+        "value": "30 дней"
+      }
+    ],
+    "alerts": [],
+    "empty_message": "За период апрель–сентябрь 2025 значимых NDVI-аномалий не зафиксировано — 0 алертов."
+  },
+  "disclaimer": "Алерты — правило/контекст наблюдения, а не причинность и не прогноз урожайности. Они фиксируют факт срабатывания пороговых правил по погодным данным и NDVI-ряду и требуют агрономической интерпретации."
+}

@@ -1,0 +1,463 @@
+/* Geo Agro Monitor — print-ready A4 report */
+:root {
+  --forest: #1f4d2f;
+  --forest-dark: #163a23;
+  --forest-soft: #2f6a45;
+  --mint: #eef7f1;
+  --mint-2: #e6f1ea;
+  --line: #d6e5da;
+  --ink: #1f2d26;
+  --muted: #5a6a62;
+  --paper: #ffffff;
+  --accent: #7ab58f;
+}
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #d9e2dc;
+  color: var(--ink);
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  font-size: 10pt;
+  line-height: 1.45;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body {
+  padding: 10mm 0;
+}
+
+.page {
+  width: 210mm;
+  height: 297mm;
+  box-sizing: border-box;
+  padding: 13mm 15mm 12mm;
+  page-break-after: always;
+  break-after: page;
+  overflow: hidden;
+  position: relative;
+  background: #fff;
+  margin: 0 auto 8mm;
+  box-shadow: 0 2px 18px rgba(22, 58, 35, 0.12);
+}
+
+.page:last-child {
+  page-break-after: auto;
+  break-after: auto;
+}
+
+@media print {
+  body {
+    padding: 0;
+    background: #fff;
+  }
+  .page {
+    margin: 0;
+    box-shadow: none;
+  }
+}
+
+/* Top decorative rule */
+.page::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4mm;
+  background: linear-gradient(90deg, var(--forest-dark) 0%, var(--forest) 45%, #5f9f78 100%);
+}
+
+/* Header band (page 1) */
+.hero-band {
+  background: linear-gradient(135deg, var(--forest-dark) 0%, var(--forest) 58%, #2f6f4a 100%);
+  color: #f4faf6;
+  margin: -2mm -15mm 5.5mm -15mm;
+  padding: 7mm 15mm 6.5mm 15mm;
+  position: relative;
+}
+
+.hero-band .eyebrow {
+  font-size: 7.5pt;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #cfe6d7;
+  margin: 0 0 2.5mm 0;
+}
+
+.hero-band h1 {
+  font-size: 20pt;
+  line-height: 1.18;
+  font-weight: 700;
+  margin: 0 0 2.5mm 0;
+  letter-spacing: 0.01em;
+  color: #ffffff;
+}
+
+.hero-band .subtitle {
+  font-size: 9.5pt;
+  margin: 0;
+  color: #dceee4;
+  font-weight: 400;
+}
+
+.hero-band .badge {
+  position: absolute;
+  right: 15mm;
+  top: 7mm;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #eaf5ee;
+  padding: 2mm 3.5mm;
+  border-radius: 4mm;
+  font-size: 7pt;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+/* Generic typography */
+p {
+  margin: 0 0 3mm 0;
+}
+
+.lead {
+  font-size: 9.6pt;
+  color: #31423a;
+  line-height: 1.55;
+  margin-bottom: 4mm;
+}
+
+.section-label {
+  font-size: 7pt;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--forest-soft);
+  margin: 0 0 1.5mm 0;
+  display: flex;
+  align-items: center;
+  gap: 2.5mm;
+}
+
+.section-label::before {
+  content: "";
+  display: inline-block;
+  width: 5mm;
+  height: 0.8mm;
+  background: #6fa886;
+  border-radius: 2mm;
+  flex: 0 0 auto;
+}
+
+h2 {
+  font-size: 15pt;
+  line-height: 1.22;
+  color: var(--forest-dark);
+  margin: 0 0 3mm 0;
+  font-weight: 700;
+}
+
+.page-intro {
+  font-size: 9.5pt;
+  color: #36453e;
+  line-height: 1.55;
+  margin-bottom: 4mm;
+}
+
+/* Figures */
+.figure {
+  margin: 0 0 3.5mm 0;
+}
+
+.figure-frame {
+  border: 1px solid var(--line);
+  border-radius: 2.5mm;
+  overflow: hidden;
+  background: #f7faf8;
+  box-shadow: 0 1px 4px rgba(31, 77, 47, 0.06);
+}
+
+.figure-frame img {
+  display: block;
+  width: 100%;
+  height: 98mm;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.figure-frame.tall img {
+  height: 102mm;
+}
+
+.figure-frame.medium img {
+  height: 92mm;
+}
+
+.figure-frame.stats img {
+  height: 84mm;
+  object-fit: contain;
+  background: #fbfdfc;
+}
+
+figcaption {
+  font-size: 8pt;
+  color: #55665e;
+  margin-top: 1.8mm;
+  line-height: 1.4;
+  padding-left: 1mm;
+}
+
+figcaption .fig-num {
+  font-weight: 700;
+  color: var(--forest);
+}
+
+/* KPI cards */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 3mm;
+  margin: 0 0 4.5mm 0;
+}
+
+.kpi-card {
+  background: var(--mint);
+  border: 1px solid #d5e6db;
+  border-radius: 3mm;
+  padding: 3mm 3.2mm 2.8mm;
+  min-height: 20mm;
+}
+
+.kpi-value {
+  font-size: 15pt;
+  line-height: 1.1;
+  font-weight: 700;
+  color: var(--forest-dark);
+  margin-bottom: 1.2mm;
+  white-space: nowrap;
+}
+
+.kpi-unit {
+  font-size: 8pt;
+  font-weight: 600;
+  color: #4f7a62;
+  margin-left: 0.8mm;
+}
+
+.kpi-label {
+  font-size: 7.6pt;
+  line-height: 1.35;
+  color: #4a5b53;
+}
+
+.kpi-note {
+  display: block;
+  font-size: 6.8pt;
+  color: #6a7a72;
+  margin-top: 0.8mm;
+}
+
+/* Bullets / feature list */
+.feature-block {
+  background: #fbfdfb;
+  border: 1px solid #dbe8e0;
+  border-left: 1.2mm solid #5f9f78;
+  border-radius: 2mm;
+  padding: 3mm 4mm 2.5mm 4mm;
+}
+
+.feature-block h3 {
+  font-size: 9.5pt;
+  margin: 0 0 2mm 0;
+  color: var(--forest-dark);
+  font-weight: 700;
+}
+
+.feature-list {
+  margin: 0;
+  padding-left: 4.2mm;
+  color: #31403a;
+}
+
+.feature-list li {
+  margin: 0 0 1.6mm 0;
+  padding-left: 1mm;
+  font-size: 8.8pt;
+  line-height: 1.45;
+}
+
+.feature-list li:last-child {
+  margin-bottom: 0;
+}
+
+.feature-list strong {
+  color: #1f4a31;
+}
+
+/* Tables */
+.table-wrap {
+  margin: 0 0 3.5mm 0;
+}
+
+.table-title {
+  font-size: 8.8pt;
+  font-weight: 700;
+  color: var(--forest-dark);
+  margin: 0 0 1.8mm 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 8.6pt;
+  line-height: 1.35;
+}
+
+thead th {
+  background: var(--forest);
+  color: #f3f8f5;
+  font-weight: 600;
+  text-align: left;
+  padding: 2mm 2.8mm;
+  border: 1px solid var(--forest);
+  font-size: 8.1pt;
+}
+
+thead th.num {
+  text-align: right;
+}
+
+tbody td {
+  padding: 1.8mm 2.8mm;
+  border: 1px solid #d7e4dc;
+  color: #2c3a35;
+  vertical-align: top;
+}
+
+tbody td.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+tbody tr:nth-child(even) {
+  background: #f6faf7;
+}
+
+tbody tr.highlight td {
+  background: #edf6f0;
+  font-weight: 600;
+  color: #1f3f2d;
+}
+
+.note-row td {
+  font-size: 7.8pt;
+  color: #5a6862;
+  background: #fbfdfc;
+}
+
+/* Detail table (page 3) */
+.detail-table td:first-child {
+  width: 36%;
+  font-weight: 600;
+  color: #234634;
+  background: #f7faf8;
+}
+
+.detail-table tbody tr:nth-child(even) td:first-child {
+  background: #f1f7f3;
+}
+
+/* Narrative paragraph */
+.narrative {
+  font-size: 9pt;
+  line-height: 1.55;
+  color: #31403a;
+  margin: 0;
+  padding: 3mm 3.5mm;
+  background: var(--mint);
+  border: 1px solid #d9e8de;
+  border-radius: 2.5mm;
+}
+
+.narrative strong {
+  color: var(--forest-dark);
+}
+
+/* Source footnote */
+.sources {
+  margin-top: 3.5mm;
+  padding-top: 2.5mm;
+  border-top: 1px solid #d8e5dd;
+  font-size: 7.2pt;
+  line-height: 1.5;
+  color: #5a6962;
+}
+
+.sources p {
+  margin: 0 0 1.2mm 0;
+}
+
+.sources p:last-child {
+  margin-bottom: 0;
+}
+
+.sources .src-label {
+  font-weight: 700;
+  color: #3d5a4a;
+}
+
+/* Footer */
+.page-footer {
+  position: absolute;
+  left: 15mm;
+  right: 15mm;
+  bottom: 7.5mm;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 10mm;
+  padding-top: 2mm;
+  border-top: 0.6pt solid #cfddd4;
+  font-size: 7pt;
+  color: #6a7872;
+  letter-spacing: 0.01em;
+}
+
+.page-footer .footer-left {
+  font-weight: 600;
+  color: #567062;
+}
+
+.page-footer .footer-right {
+  white-space: nowrap;
+  color: #5f7068;
+}
+
+.page-footer .page-num {
+  font-weight: 700;
+  color: var(--forest);
+}
+
+/* Small utility */
+.muted {
+  color: var(--muted);
+}
+
+.spacer-2 {
+  height: 2mm;
+}

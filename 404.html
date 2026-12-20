@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — Страница не найдена | Geo Agro Monitor</title>
+  <meta name="robots" content="noindex">
+  <style>
+    :root {
+      --green-900: #1f4d2b;
+      --green-700: #2f6f3e;
+      --green-100: #eaf3ec;
+      --sand-50: #f7f8f5;
+      --text: #1f2a1f;
+      --muted: #5f6f63;
+      --white: #ffffff;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: "Segoe UI", "Noto Sans", Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse 900px 500px at 10% -10%, #dceade 0%, transparent 70%),
+        linear-gradient(180deg, var(--sand-50) 0%, #eef4ef 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      width: min(680px, 100%);
+      background: var(--white);
+      border: 1px solid #dbe7dd;
+      border-radius: var(--radius);
+      padding: 48px 40px;
+      box-shadow: 0 12px 32px rgba(31, 77, 43, 0.08);
+      text-align: center;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 28px;
+      color: var(--green-900);
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+    }
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #3f8f55 0%, var(--green-900) 100%);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 18px;
+      line-height: 1;
+      flex: 0 0 auto;
+    }
+    .code {
+      margin: 0;
+      font-size: 88px;
+      line-height: 1;
+      font-weight: 800;
+      color: var(--green-700);
+      letter-spacing: -0.03em;
+    }
+    h1 {
+      margin: 18px 0 12px;
+      font-size: 28px;
+      line-height: 1.2;
+      color: var(--green-900);
+    }
+    p {
+      margin: 0 auto 28px;
+      max-width: 440px;
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+    .actions {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--green-700);
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(47, 111, 62, 0.25);
+    }
+    .btn-primary:hover {
+      background: var(--green-900);
+    }
+    .note {
+      margin-top: 28px;
+      font-size: 13px;
+      color: #7a8a7d;
+    }
+    @media (max-width: 520px) {
+      .card { padding: 36px 22px; }
+      .code { font-size: 64px; }
+      h1 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <a class="brand" href="./" aria-label="Geo Agro Monitor — на главную">
+      <span class="brand-mark" aria-hidden="true">◎</span>
+      <span>Geo Agro Monitor</span>
+    </a>
+    <p class="code" aria-hidden="true">404</p>
+    <h1>Страница не найдена</h1>
+    <p>Такой страницы нет или она была перемещена. Вернитесь на главную страницу демо-сайта мониторинга.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="./">На главную</a>
+    </div>
+    <p class="note">Geo Agro Monitor · Азовский район, Ростовская область</p>
+  </main>
+</body>
+</html>

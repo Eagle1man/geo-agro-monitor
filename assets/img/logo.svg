@@ -1,0 +1,27 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" width="320" height="64" role="img" aria-label="Geo Agro Monitor">
+  <defs>
+    <clipPath id="r">
+      <rect x="4" y="8" width="48" height="48" rx="13" ry="13"/>
+    </clipPath>
+  </defs>
+  <!-- mark -->
+  <g>
+    <rect x="4" y="8" width="48" height="48" rx="13" ry="13" fill="#1a5c3a"/>
+    <g clip-path="url(#r)">
+      <ellipse cx="17" cy="50" rx="26" ry="17" fill="#237a4a"/>
+      <ellipse cx="15" cy="48" rx="20" ry="13" fill="#4aa35a"/>
+      <ellipse cx="13" cy="46" rx="14" ry="9" fill="#8bc34a"/>
+      <ellipse cx="12" cy="44" rx="8" ry="5.5" fill="#c7d95a"/>
+      <path d="M39 19c-6.5 0-13 3.5-16.5 9.5-3 4.5-3 10 0 14.5 1 2 3 3.5 5.5 3.5 3.5 0 6.5-2 8.5-4.5 3.5-5 5.5-11 4.5-17.5 0-2.5-1-4.5-2-5.5z" fill="#eaf5e6" fill-opacity="0.95"/>
+      <path d="M39 19c-1 1-2 2-2 5.5 0 6.5-2 13-5.5 17.5-2 2.5-4.5 4.5-8.5 4.5" fill="none" stroke="#1a5c3a" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M33.5 28.5c-3.5 1-6.5 3.5-8.5 6.5" fill="none" stroke="#1a5c3a" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M36.5 36c-3 1-5.5 3-7.5 5.5" fill="none" stroke="#1a5c3a" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="38.5" cy="24.5" r="2" fill="#1a5c3a"/>
+    </g>
+  </g>
+  <!-- wordmark -->
+  <g fill="#1f3d2b" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+    <text x="64" y="34" font-size="24" font-weight="700" letter-spacing="0.2">Geo Agro</text>
+    <text x="64" y="52" font-size="15" font-weight="600" letter-spacing="2.2" fill="#4f7a5a">MONITOR</text>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+﻿{
+  "title": "Сезонный профиль NDVI — 2025",
+  "subtitle": "Азовский район (сельхозугодья), сезон апрель–сентябрь 2025",
+  "coverage_note": "4 тайла MGRS в bbox района; композиты собраны по зонам 37TEN/37TEM. В демо пространственные растровые слои показаны для мая и сентября; метрики рассчитаны платформой по всем месяцам сезона.",
+  "honest_note": "Пространственные слои в демо — визуализация Sentinel-2 L2A; метрики — из расчётов платформы.",
+  "method_note": "NDVI = (B08 − B04) / (B08 + B04). Помесячный композит: медиана по пикселю из сцен Sentinel-2 L2A (20 м, EPSG:3857), маска облаков/тени/снега по SCL {0,1,3,8,9,10,11}. Средние — по маске района и по маске сельхозугодий (OSM cropland).",
+  "season": [
+    { "month": "2025-04", "label": "Апр", "label_full": "Апрель 2025", "district_mean": 0.4508, "cropland_mean": 0.4496, "valid_fraction": 0.839, "scenes": 19, "has_raster": false },
+    { "month": "2025-05", "label": "Май", "label_full": "Май 2025",     "district_mean": 0.5674, "cropland_mean": 0.5454, "valid_fraction": 0.839, "scenes": 21, "has_raster": true },
+    { "month": "2025-06", "label": "Июн", "label_full": "Июнь 2025",    "district_mean": 0.4540, "cropland_mean": 0.3795, "valid_fraction": 0.839, "scenes": 19, "has_raster": false },
+    { "month": "2025-07", "label": "Июл", "label_full": "Июль 2025",    "district_mean": 0.3291, "cropland_mean": 0.2209, "valid_fraction": 0.839, "scenes": 31, "has_raster": false },
+    { "month": "2025-08", "label": "Авг", "label_full": "Август 2025",  "district_mean": 0.2926, "cropland_mean": 0.1861, "valid_fraction": 0.839, "scenes": 35, "has_raster": false },
+    { "month": "2025-09", "label": "Сен", "label_full": "Сентябрь 2025","district_mean": 0.2760, "cropland_mean": 0.2584, "valid_fraction": 0.839, "scenes": 28, "has_raster": true }
+  ],
+  "legend": {
+    "min": -0.2,
+    "mid": 0.35,
+    "max": 0.9,
+    "low": "низкий / открытая почва",
+    "mid_label": "средний",
+    "high": "высокий / густая растительность"
+  }
+}
