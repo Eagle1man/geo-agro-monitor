@@ -1,4 +1,4 @@
-﻿/**
+/**
  * Geo Agro Monitor — app bootstrap
  * Mounts section modules and wires global UI behavior.
  */
@@ -9,6 +9,7 @@ const SECTION_MODULES = [
   { id: 'analytics', specifier: './analytics.js', exportName: 'renderAnalytics' },
   { id: 'alerts', specifier: './alerts.js', exportName: 'renderAlerts' },
   { id: 'yields', specifier: './yields.js', exportName: 'renderYields' },
+  { id: 'valuation', specifier: './valuation.js', exportName: 'renderValuation' },
   { id: 'report', specifier: './report.js', exportName: 'renderReport' },
   { id: 'technology', specifier: './technology.js', exportName: 'renderTechnology' },
   { id: 'about', specifier: './about.js', exportName: 'renderAbout' },
