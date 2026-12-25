@@ -165,11 +165,12 @@ function buildStats(data) {
     const decimalSep = s.decimalSep || ",";
     const group = s.group !== false && (s.group === true || Number(s.value) >= 1000);
     const target = Number(s.value);
+    const suffix = s.suffix || "";
     const display = formatNumber(target, decimals, decimalSep, group);
     return `
       <div class="ov-stat" style="--ov-delay:${i * 0.06}s">
         <div class="ov-stat__value">
-          <span class="ov-counter" data-target="${escapeHtml(String(target))}" data-decimals="${decimals}" data-suffix="${escapeHtml(s.suffix || "")}" data-sep="${escapeHtml(decimalSep)}" data-group="${group ? "1" : "0"}">${escapeHtml(display)}</span>
+          <span class="ov-counter" data-target="${escapeHtml(String(target))}" data-decimals="${decimals}" data-suffix="${escapeHtml(suffix)}" data-sep="${escapeHtml(decimalSep)}" data-group="${group ? "1" : "0"}">${escapeHtml(display + suffix)}</span>
         </div>
         <div class="ov-stat__label">${escapeHtml(s.label)}</div>
         <div class="ov-stat__detail">${escapeHtml(s.detail || "")}</div>

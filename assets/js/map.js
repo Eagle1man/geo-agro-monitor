@@ -300,6 +300,16 @@ function setStatus(root, message, kind) {
   el.className = 'map-status' + (kind ? ' map-status--' + kind : '') + (message ? ' is-visible' : '');
 }
 
+function clearLayerStatus(root) {
+  const el = root.querySelector('#map-status');
+  if (!el || !el.textContent) return;
+  const t = el.textContent;
+  // Clear only messages produced by layer loading/switching, keep boundary/cropland warnings.
+  if (t.includes('не загрузился') || t.includes('не указаны границы') || t.includes('Слой для выбранного месяца не найден')) {
+    setStatus(root, '', '');
+  }
+}
+
 function updateStats(root, layer) {
   const stats = root.querySelector('#map-stats');
   if (!stats) return;
@@ -509,6 +519,7 @@ function showLayer(root, state, layerId) {
     state.ndviOverlay = null;
   }
 
+  clearLayerStatus(root);
   state.currentLayerId = layerId;
   markActiveMonth(root, layerId);
   updateStats(root, layer);
@@ -538,7 +549,7 @@ function showLayer(root, state, layerId) {
     if (state.ndviOverlay === overlay) state.ndviOverlay = null;
   });
   overlay.on('load', () => {
-    if (!loadFailed) setStatus(root, '', '');
+    if (!loadFailed) clearLayerStatus(root);
   });
 
   overlay.addTo(map);

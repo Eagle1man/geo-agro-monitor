@@ -101,7 +101,7 @@ export function renderAbout(root) {
                 <a class="about-source-link" href="https://open-meteo.com" target="_blank" rel="noopener noreferrer">open-meteo.com <span aria-hidden="true">↗</span></a>
               </li>
               <li class="about-source">
-                <span class="about-source-name">Ростовстат</span>
+                <span class="about-source-name">Росстат / Ростовстат</span>
                 <span class="about-source-desc">официальная статистика урожайности</span>
                 <a class="about-source-link" href="https://61.rosstat.gov.ru" target="_blank" rel="noopener noreferrer">61.rosstat.gov.ru <span aria-hidden="true">↗</span></a>
               </li>

@@ -37,6 +37,14 @@ const FILES = [
     download: '',
     external: true,
   },
+  {
+    label: 'Версия для печати',
+    meta: 'HTML · компактная печатная версия',
+    href: 'report_print.html',
+    icon: 'print',
+    download: '',
+    external: true,
+  },
 ];
 
 function escapeHtml(str) {
@@ -182,13 +190,16 @@ function fileIcon(kind) {
     csv: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true"><path d="M7 3h7l5 5v13H7z" stroke="currentColor" stroke-width="1.6"/><path d="M14 3v5h5" stroke="currentColor" stroke-width="1.6"/><path d="M9 13h6M9 16h6M9 10h2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>',
     doc: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true"><path d="M7 3h7l5 5v13H7z" stroke="currentColor" stroke-width="1.6"/><path d="M14 3v5h5" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 12h2l1 3 1-3h2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     pdf: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true"><path d="M7 3h7l5 5v13H7z" stroke="currentColor" stroke-width="1.6"/><path d="M14 3v5h5" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 15.5v-3h1.2a1 1 0 1 1 0 2H8.5m4.5 1v-3h1a1.5 1.5 0 0 1 0 3z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    print: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true"><path d="M7 8V3h10v5" stroke="currentColor" stroke-width="1.6"/><path d="M7 17h10v4H7z" stroke="currentColor" stroke-width="1.6"/><rect x="4" y="8" width="16" height="9" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 13h3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>',
   };
   return icons[kind] || icons.md;
 }
 
 function buildFileCard(file) {
   const attrs = file.external ? ' target="_blank" rel="noopener noreferrer"' : ` download="${escapeHtml(file.download)}"`;
-  const hint = file.icon === 'pdf' ? '<span class="rp-file-card__hint">Откроется в новой вкладке</span>' : '<span class="rp-file-card__hint">Скачать файл</span>';
+  const hint = file.external
+    ? '<span class="rp-file-card__hint">Откроет в новой вкладке</span>'
+    : '<span class="rp-file-card__hint">Скачать файл</span>';
   return `
     <a class="rp-file-card rp-file-card--${escapeHtml(file.icon)}" href="${escapeHtml(file.href)}"${attrs}>
       <span class="rp-file-card__icon">${fileIcon(file.icon)}</span>
