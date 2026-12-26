@@ -461,3 +461,174 @@ tbody tr.highlight td {
 .spacer-2 {
   height: 2mm;
 }
+
+/* ==================== Page 4: Land valuation ==================== */
+.val-intro {
+  margin-bottom: 3mm;
+}
+
+.val-kpi-grid {
+  margin-bottom: 3.5mm;
+}
+
+.val-kpi-grid .kpi-card {
+  min-height: 18mm;
+  padding: 2.6mm 3mm 2.4mm;
+}
+
+.val-kpi-grid .kpi-value {
+  font-size: 14pt;
+}
+
+.val-value-sm {
+  font-size: 13.5pt !important;
+}
+
+.val-table-wrap {
+  margin-bottom: 3mm;
+}
+
+.val-table td,
+.val-table th {
+  padding: 1.7mm 2.6mm;
+}
+
+.val-sub {
+  display: block;
+  font-size: 6.8pt;
+  color: #64756d;
+  font-weight: 400;
+  margin-top: 0.5mm;
+  line-height: 1.3;
+}
+
+.val-table-note {
+  margin: 1.6mm 0 0 0;
+  font-size: 7.2pt;
+  color: #5a6962;
+  line-height: 1.4;
+  padding-left: 1mm;
+}
+
+.val-example {
+  border: 1px solid #cfe0d5;
+  border-radius: 2.5mm;
+  background: #fbfefd;
+  overflow: hidden;
+  margin: 0 0 3mm 0;
+}
+
+.val-example-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3mm;
+  padding: 2.2mm 3.5mm;
+  background: linear-gradient(90deg, #edf6f0 0%, #f7fbf9 100%);
+  border-bottom: 1px solid #d8e7de;
+}
+
+.val-example-badge {
+  font-size: 7.6pt;
+  font-weight: 700;
+  color: var(--forest-dark);
+  letter-spacing: 0.02em;
+}
+
+.val-example-verdict {
+  font-size: 7.2pt;
+  font-weight: 700;
+  color: #1f6a3a;
+  background: #e7f3eb;
+  border: 1px solid #b9d7c5;
+  border-radius: 3mm;
+  padding: 0.8mm 2.5mm;
+  white-space: nowrap;
+}
+
+.val-example-body {
+  padding: 2.5mm 3.5mm 2.8mm;
+}
+
+.val-example-title {
+  font-size: 9.4pt;
+  font-weight: 700;
+  color: #1f3f2d;
+  margin-bottom: 0.8mm;
+}
+
+.val-example-muted {
+  font-weight: 500;
+  color: #5a6a62;
+  font-size: 8.6pt;
+}
+
+.val-example-meta {
+  font-size: 7.5pt;
+  color: #52625a;
+  margin-bottom: 2.2mm;
+  line-height: 1.4;
+}
+
+.val-example-meta code,
+.val-disclaimer code {
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 0.95em;
+  background: #f0f5f2;
+  padding: 0 0.8mm;
+  border-radius: 1mm;
+  color: #39574a;
+}
+
+.val-example-metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.4mm 4mm;
+}
+
+.val-metric {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 3mm;
+  padding: 1.1mm 0;
+  border-bottom: 1px dotted #d7e4dc;
+  font-size: 7.5pt;
+}
+
+.val-metric-label {
+  color: #55665e;
+  flex: 0 0 auto;
+}
+
+.val-metric-value {
+  color: #203a2d;
+  font-weight: 600;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.val-metric-muted {
+  font-weight: 500;
+  color: #5f7068;
+}
+
+.val-good {
+  color: #1f6a3a;
+}
+
+.val-disclaimer {
+  font-size: 7pt;
+  line-height: 1.45;
+  color: #55655d;
+  background: #f7faf8;
+  border: 1px solid #dbe8e0;
+  border-left: 1.2mm solid #7ab58f;
+  border-radius: 2mm;
+  padding: 2.4mm 3.2mm;
+  margin: 0;
+}
+
+.val-disclaimer strong {
+  color: #2f5a42;
+}

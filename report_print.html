@@ -65,7 +65,7 @@
 
     <footer class="page-footer">
       <span class="footer-left">Geo Agro Monitor · Азовский район · 2026</span>
-      <span class="footer-right">стр. <span class="page-num">1</span> из 3</span>
+      <span class="footer-right">стр. <span class="page-num">1</span> из 4</span>
     </footer>
   </section>
 
@@ -149,7 +149,7 @@
 
     <footer class="page-footer">
       <span class="footer-left">Geo Agro Monitor · Азовский район · 2026</span>
-      <span class="footer-right">стр. <span class="page-num">2</span> из 3</span>
+      <span class="footer-right">стр. <span class="page-num">2</span> из 4</span>
     </footer>
   </section>
 
@@ -206,7 +206,97 @@
 
     <footer class="page-footer">
       <span class="footer-left">Geo Agro Monitor · Азовский район · 2026</span>
-      <span class="footer-right">стр. <span class="page-num">3</span> из 3</span>
+      <span class="footer-right">стр. <span class="page-num">3</span> из 4</span>
+    </footer>
+  </section>
+
+  <!-- ==================== PAGE 4 ==================== -->
+  <section class="page page-4">
+    <p class="section-label">Оценка земли</p>
+    <h2>Оценка земли и стоимость участков</h2>
+    <p class="page-intro val-intro">
+      Индикативный модуль оценки сельхозземель Азовского района: OSM-контуры cropland обогащены
+      NDVI (сезон 2025) и кадастровыми сведениями НСПД/ПКК (ЕГРН, WMS слой 36048). Доходный подход
+      считается по сценарным ценам/затратам и ставке капитализации.
+    </p>
+
+    <div class="kpi-grid val-kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-value">1&nbsp;890</div>
+        <div class="kpi-label">OSM-контуров cropland<span class="kpi-note">с NDVI — 1&nbsp;571 (117&nbsp;476,41&nbsp;га)</span></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value">1&nbsp;759</div>
+        <div class="kpi-label">Найдены в НСПД/ПКК<span class="kpi-note">с кадастр. стоимостью — 1&nbsp;506</span></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value">174&nbsp;900<span class="kpi-unit">₽/га</span></div>
+        <div class="kpi-label">Медиана кадастр. стоимости<span class="kpi-note">1&nbsp;554 уникальных номера</span></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value val-value-sm">17,90<span class="kpi-unit">млрд ₽</span></div>
+        <div class="kpi-label">Сумма кадастр. стоимости<span class="kpi-note">17&nbsp;898&nbsp;166&nbsp;341,98&nbsp;₽ (уникальные)</span></div>
+      </div>
+    </div>
+
+    <div class="table-wrap val-table-wrap">
+      <p class="table-title">Сценарная доходная оценка (база Росстат 2024, 16&nbsp;000&nbsp;₽/т, 38&nbsp;000&nbsp;₽/га, кап. ставка 5%)</p>
+      <table class="val-table">
+        <thead>
+          <tr>
+            <th>Сценарий / показатель</th>
+            <th class="num">Урожайность</th>
+            <th class="num">Чистый доход</th>
+            <th class="num">Доходная стоимость земли</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="highlight">
+            <td><strong>Зерновые и зернобобовые (без кукурузы)</strong><span class="val-sub">сценарий по умолчанию, 9 культур в каталоге</span></td>
+            <td class="num">42,13&nbsp;ц/га</td>
+            <td class="num">3&nbsp;455,2&nbsp;млн&nbsp;₽</td>
+            <td class="num">69&nbsp;202,6&nbsp;млн&nbsp;₽</td>
+          </tr>
+          <tr>
+            <td><strong>Подсолнечник</strong><span class="val-sub">альтернативный сценарий</span></td>
+            <td class="num">13,55&nbsp;ц/га</td>
+            <td class="num">1&nbsp;654,4&nbsp;млн&nbsp;₽</td>
+            <td class="num">33&nbsp;941,4&nbsp;млн&nbsp;₽</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="val-table-note">По умолчанию (зерновые): валовая выручка 7&nbsp;919&nbsp;301&nbsp;287,97&nbsp;₽; затраты 4&nbsp;464&nbsp;103&nbsp;743,40&nbsp;₽; чистый доход 3&nbsp;455&nbsp;197&nbsp;544,57&nbsp;₽; доходная стоимость 69&nbsp;202&nbsp;601&nbsp;882,02&nbsp;₽; площадь (NDVI) 117&nbsp;476,41&nbsp;га. Подсолнечник: чистый доход 1&nbsp;654&nbsp;416&nbsp;751,14&nbsp;₽; доходная стоимость 33&nbsp;941&nbsp;398&nbsp;500,06&nbsp;₽.</p>
+    </div>
+
+    <div class="val-example">
+      <div class="val-example-head">
+        <span class="val-example-badge">Пример оценки предложения</span>
+        <span class="val-example-verdict">Выгодно: цена ниже консервативной оценки</span>
+      </div>
+      <div class="val-example-body">
+        <div class="val-example-main">
+          <div class="val-example-title">КН 61:01:0600012:679 <span class="val-example-muted">· продают за 8&nbsp;000&nbsp;000&nbsp;₽</span></div>
+          <div class="val-example-meta">1 OSM-контур <code>way:54518800</code> · площадь 104,97&nbsp;га · урожайность 46,16&nbsp;ц/га · сценарий «зерновые/зернобобовые»</div>
+        </div>
+        <div class="val-example-metrics">
+          <div class="val-metric"><span class="val-metric-label">Доходная оценка</span><span class="val-metric-value">75&nbsp;276&nbsp;660,52&nbsp;₽</span></div>
+          <div class="val-metric"><span class="val-metric-label">Консервативная / оптимистичная</span><span class="val-metric-value">56&nbsp;669&nbsp;434,08 / 93&nbsp;889&nbsp;192,80&nbsp;₽</span></div>
+          <div class="val-metric"><span class="val-metric-label">Кадастровая стоимость (ЕГРН)</span><span class="val-metric-value">19&nbsp;808&nbsp;712&nbsp;₽ <span class="val-metric-muted">(178&nbsp;200&nbsp;₽/га)</span></span></div>
+          <div class="val-metric"><span class="val-metric-label">Дисконт к оценке / окупаемость</span><span class="val-metric-value val-good">89,37&nbsp;% · 2,13&nbsp;года</span></div>
+          <div class="val-metric"><span class="val-metric-label">Доходность на цену</span><span class="val-metric-value val-good">47,05&nbsp;%</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="val-disclaimer">
+      <strong>Дисклеймеры.</strong> Оценка индикативная (NDVI-прокси + сценарные цены/затраты/ставка), не официальная кадастровая/рыночная.
+      OSM-контуры могут не совпадать с границами ЕГРН; кадастровая стоимость — не рыночная цена сделки.
+      NDVI 2024 отсутствует (сезон 2025). По кадастровой стоимости учтено 1&nbsp;506 контуров (по <code>cadastral_value_per_ha_rub &gt; 0</code>; по <code>cost_value &gt; 0</code> — 1&nbsp;507).
+    </div>
+
+    <footer class="page-footer">
+      <span class="footer-left">Geo Agro Monitor · Азовский район · 2026</span>
+      <span class="footer-right">стр. <span class="page-num">4</span> из 4</span>
     </footer>
   </section>
 
