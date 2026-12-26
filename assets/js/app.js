@@ -10,6 +10,7 @@ const SECTION_MODULES = [
   { id: 'alerts', specifier: './alerts.js', exportName: 'renderAlerts' },
   { id: 'yields', specifier: './yields.js', exportName: 'renderYields' },
   { id: 'valuation', specifier: './valuation.js', exportName: 'renderValuation' },
+  { id: 'ai-agent', specifier: './ai-agent.js', exportName: 'renderAiAgent' },
   { id: 'report', specifier: './report.js', exportName: 'renderReport' },
   { id: 'technology', specifier: './technology.js', exportName: 'renderTechnology' },
   { id: 'about', specifier: './about.js', exportName: 'renderAbout' },
@@ -283,7 +284,8 @@ async function mountSection({ id, specifier, exportName }) {
       throw new Error(`Export "${exportName}" is missing or not a function in ${specifier}`);
     }
 
-    await Promise.resolve(render(root));
+    const ctx = { L: window.L || null, sectionId: id };
+    await Promise.resolve(render(root, ctx));
   } catch (error) {
     // Isolate errors: a broken section must not kill others
     renderSectionError(root, id, error);

@@ -32,6 +32,16 @@
   Сводка (сценарий по умолчанию): средневзвешенная урожайность 42,13 ц/га,
   валовая выручка 7 919 301 287,97 ₽, чистый доход 3 455 197 544,57 ₽,
   доходная стоимость 69 202 601 882,02 ₽; 9 культур в калькуляторе.
+
+- **ИИ-агент** - демо-секция подбора и оценки участков (`section#ai-agent`,
+  `assets/js/ai-agent.js`, ES-модуль `renderAiAgent(root, ctx)`, стили
+  `assets/css/ai-agent.css`, данные `assets/data/ai_parcels.json` + `assets/data/valuation.json`).
+  Работает локально в браузере (детерминированный разбор запроса, без LLM и без ключей):
+  подбор по площади/бюджету/культуре, карточки с экономикой и рисками, показ на карте,
+  озвучка (Web Speech API, при поддержке браузера) и печать/PDF карточки.
+  Опционально может обращаться к внешнему API (`POST /api/v1/ai/agent/chat`) при явной
+  настройке `window.GEO_AGRO_AI_API_BASE` или `meta.api_base`; при ошибке/таймауте
+  автоматически остаётся локальный режим. Это демо-инструмент, не кадастровая оценка.
 - **Отчёт** — предпросмотр районного отчёта и ссылки на DOCX/PDF/print-версию (а также MD/CSV).
 - **Технологии** — пайплайн от Sentinel-2 STAC до карты и API, стек и границы интерпретации.
 - **О проекте** — источники данных, ограничения и ссылка на репозиторий.
@@ -63,6 +73,7 @@
 - Чистый статический стек: HTML5, CSS3, ES-модули; без сборки, фреймворков и CDN.
 - [Leaflet 1.9.4](https://leafletjs.com/) подключён локально (`vendor/leaflet/`, BSD-2-Clause).
 - Все пути относительные (`assets/...`, `vendor/...`) — сайт работает из подкаталога GitHub Pages.
+- ИИ-агент на демо-сайте работает локально по предсобранным данным; внешний API не обязателен и по умолчанию не используется. Ответы носят справочный характер и не являются агрономическим заключением или сделочной рекомендацией.
 - OSM-тайлы подложки загружаются из `tile.openstreetmap.org`.
 
 ## Локальный запуск
@@ -79,14 +90,14 @@ ES-модули требуют HTTP.
 ## Структура
 
 ```text
-index.html                 # SPA-каркас (9 разделов)
+index.html                 # SPA-каркас (10 разделов)
 report_print.html          # Печатная 3-страничная версия отчёта (A4)
 404.html · robots.txt · .nojekyll
 README.md · NOTICE.md
 assets/
-  css/                     # base.css + стили разделов + valuation.css + report_print.css
-  js/                      # app.js и модули разделов (overview, map, analytics, alerts, yields, valuation, report, technology, about)
-  data/                    # JSON-слои, GeoJSON (граница, сельхозземли), NDVI PNG-слои, valuation.json, markdown отчёта
+  css/                     # base.css + стили разделов + valuation.css + ai-agent.css + report_print.css
+  js/                      # app.js и модули разделов (overview, map, analytics, alerts, yields, valuation, ai-agent, report, technology, about)
+  data/                    # JSON-слои, GeoJSON (граница, сельхозземли), NDVI PNG-слои, valuation.json, ai_parcels.json, markdown отчёта
   img/                     # скриншоты, OG-обложка, favicon, логотип
   docs/                    # PDF/DOCX/CSV отчёты
 vendor/leaflet/            # Leaflet 1.9.4 (JS, CSS, маркеры, LICENSE)
