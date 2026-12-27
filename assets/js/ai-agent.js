@@ -800,6 +800,10 @@ export async function renderAiAgent(root, ctx = {}) {
     el('p', { class: 'ai-agent__lead', text: 'Локальный детерминированный поиск по данным Азовского района: культура, площадь, бюджет, СХН-фильтр. Формулы совпадают с оценочным модулем. Без бэкенда.' }),
   ]);
 
+  const coverageNote = el('div', { class: 'ai-agent__coverage-note' });
+  const coverageMain = el('p', { class: 'ai-agent__coverage-note-main', text: (meta && meta.coverage_note) ? meta.coverage_note : '' });
+  coverageNote.append(coverageMain);
+
   const form = el('div', { class: 'ai-agent__form' });
   const qLabel = el('label', { class: 'ai-agent__label', for: 'ai-agent-q', text: 'Запрос' });
   const qInput = el('textarea', { class: 'ai-agent__input', id: 'ai-agent-q', rows: '3', placeholder: 'Например: подбери 3 участка под озимую пшеницу около 100 га, бюджет до 30 млн, только СХН' });
@@ -905,7 +909,7 @@ export async function renderAiAgent(root, ctx = {}) {
     el('span', { text: meta.disclaimer || 'Ориентировочная модельная оценка для скрининга, не официальная и не рыночная оценка.' })
   );
 
-  root.append(header, form, answerBox, layout, disclaimer);
+  root.append(header, coverageNote, form, answerBox, layout, disclaimer);
 
   const miniMap = createMiniMap(mapBox);
   await miniMap.init();

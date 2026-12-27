@@ -20,7 +20,47 @@
       "land_value_income_rub": "max(net_income_rub, 0) / cap_rate (доходный подход, бессрочная капитализация)",
       "confidence": "high: valid_fraction >= 0.7 и месяцев >= 5; medium: valid_fraction >= 0.45 и месяцев >= 3; low: иначе"
     },
-    "agri_category_prefix": "Земли сельскохозяйственного назначения"
+    "agri_category_prefix": "Земли сельскохозяйственного назначения",
+    "coverage": {
+      "yield": {
+        "year": 2024,
+        "crop": "зерновые и зернобобовые культуры (без кукурузы)",
+        "crop_en": "grain and leguminous crops (excluding corn)",
+        "unit": "ц/га",
+        "region": "Ростовская область",
+        "records_total": 54,
+        "records_by_type": {
+          "city": 11,
+          "district": 43
+        },
+        "districts_count": 43,
+        "urban_okrugs_count": 11,
+        "regional_average_yield_c_per_ha": 33.2,
+        "source_files": [
+          "data/rosstat/rostov_grain_yield_2024.json"
+        ]
+      },
+      "ndvi_districts": {
+        "period": "2025-06",
+        "product": "Sentinel-2 L2A NDVI (monthly mosaic, best-scene-per-tile)",
+        "districts_total": 5,
+        "status_counts": {
+          "no_valid_data": 2,
+          "ok": 3
+        },
+        "reliable_count": 2,
+        "partial_count": 1,
+        "no_valid_data_count": 2,
+        "reliable_districts": [
+          "Азовский район",
+          "Зерноградский район"
+        ],
+        "source_files": [
+          "data/rosstat/multi_district_ndvi_2025-06.json"
+        ]
+      }
+    },
+    "coverage_note": "Покрытие (факт): урожайность 2024 — зерновые и зернобобовые культуры (без кукурузы); записей по региону: 54 (43 районов, 11 городских округов), средняя по области 33.2 ц/га. NDVI-мозаика 2025-06 (Sentinel-2): 5 районов в окне (надёжных 2, частично/ненадёжных 1, без валидных данных 2). Статическая демо-карточка: только Азовский район (OSM-контуры + NDVI 2025). Слои почв/рельефа/климата доступны в серверном AI-агенте; статическое демо внешних запросов не делает."
   },
   "summary": {
     "parcels_total": 1890,
